@@ -1,7 +1,15 @@
-## Hi there 👋
+<h1>Hallo!!! Мое имя Владислав </h1>
+
+Я студент изучащий программирование, 3д моделирование, базы данных, на данный момент у меня есть базовые знания Python,и минимальные знания блендера
+<h2>Мои примеры работ</h2>
+<a href="https://github.com/legocat1790/site14">Сайт для продажи запчастей автомобилей</a>
+
+
+
+
 
 <!--
-**legocat1790/legocat1790** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+** legocat1790/legocat1790.github.io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
